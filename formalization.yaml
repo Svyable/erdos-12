@@ -1,0 +1,52 @@
+version: v0.4
+project:
+  name: "Erdős #12: Density zero"
+  description: "Complete Lean formalization of the density-zero variant, using a direct residue-class refinement argument. No claim of new mathematics or priority."
+  authors:
+  - Sven Hardy Benson
+  license: Apache-2.0
+  responsible_maintainers:
+  - Sven Hardy Benson
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11B05
+sources:
+- title: On the divisibility properties of sequences of integers
+  authors:
+  - Paul Erdős
+  - András Sárközy
+  type: article
+  location: "Proceedings of the London Mathematical Society (3) 21 (1970), 97–101; theorem on p. 98"
+  relationship: formalizes
+  note: "Formalizes the theorem by residue-class halving, not a line-by-line port of the article's proof."
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/e45e0484418a66ec3bf9a9abcf36a5aa40fd7268/FormalConjectures/ErdosProblems/12.lean
+  relationship: builds-on
+  note: "Exact statement and IsGood definition."
+status:
+  scope: "Erdos12.erdos_12.variants.erdos_sarkozy_density_0 only. Other variants and the reciprocal-summability statement are not included."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: Human-directed AI-assisted Lean proof engineering
+    cost:
+      spend_usd: not tracked
+    prompting_notes: Parallel source screening and proof development, Lean compile and axiom checks.
+  spend_usd: not tracked
+fidelity:
+  divergences: none known
+alignment:
+  namespace: Erdos12
+  statements:
+  - source: Erdős–Sárközy (1970), theorem p. 98
+    lean: Erdos12.erdos_12.variants.erdos_sarkozy_density_0
+    module: Challenge
+    status: proved
+
