@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos12.erdos_12.variants.erdos_sarkozy_density_0"
+  ],
+  "definition_names": [
+    "Erdos12.IsGood",
+    "Set.partialDensity",
+    "Set.HasDensity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
+
